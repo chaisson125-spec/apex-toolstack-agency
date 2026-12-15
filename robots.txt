@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apex-toolstack-agency.apextoolstack.workers.dev/sitemap.xml
